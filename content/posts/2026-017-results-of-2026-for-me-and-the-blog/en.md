@@ -8,7 +8,7 @@ seo_image = "cover.png"
 
 /// brigid-images
 caption = """Blog metrics for 2026.<br/>
-Website traffic dropped by half, Google search impressions fell by a quarter, but there were 22k impressions in Google's generative search in the last six months."""
+Website visits dropped by half, Google search impressions fell by a quarter, but there were 22k impressions in Google's generative search in the last six months."""
 
 [[images]]
 src = "site-unique-visitors.png"
@@ -29,18 +29,18 @@ The New Year is approaching, it's time to sum up the results of this year. Let m
 
 ## Blog metrics
 
-ИИ и бан интернета в России шатают блог неимоверно:
+AI and Russia's internet crackdown are really rocking my blog:
 
-- Посещаемость сайта упала в 2 раза.
-- Показы в выдаче Google упали на четверть.
+- Visits to the site dropped by half.
+- Google search impressions fell by a quarter.
 
-Зато за полгода было 22k показов в генеративной выдаче Google — почти в 3 раза больше, чем уникальных посетителей сайта за весь год.
+On the bright side, though, the blog got 22k impressions in Google’s generative search results in the last 6 months — almost 3 times the number of unique visitors the site got all year.
 
-Генеративная выдача — это когда вам сразу дают сгенерированный ответ со ссылками на источники — материалы блога используются для ответа, но никто на сайт не переходит.
+Generative search is when you get an AI-generated answer right away, complete with links to the sources — the blog's content is used to generate the answer, but nobody visits the site.
 
 /// brigid-images
 src = "generative-search-example.png"
-caption = "Выглядеть использование материалов блога может вот так."
+caption = "How the use of blog materials might look like."
 ///
 
 Для персональных блогов генеративная выдача, конечно, сильный удар. Такие блогеры, как я, ведь ничего не продают. Ценность блога для нас состоит в донесении личной картины мира до читателя. А это требует, во-первых, чтобы читатель прочитал весь пост (а не пережёванную статистикой информацию), а во-вторых, чтобы читатель пошёл изучать другие посты, подписался на блог, etc. Генеративная выдача убивает и то и другое.
