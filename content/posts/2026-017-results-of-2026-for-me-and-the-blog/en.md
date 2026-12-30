@@ -1,8 +1,8 @@
 ---
-title = "Results of 2026 for me and my blog"
+title = "How 2026 went for me and my blog"
 tags = [ "blog", "practice", "reflection", "annual-report"]
 published_at = "2026-12-30T12:00:00+00:00"
-seo_description = "What I was doing in 2026, how my plans for the past year went, and what my plans are for the coming year."
+seo_description = "What I did in 2026, how my plans for the past year went, and what my plans are for the coming year."
 seo_image = "cover.png"
 ---
 
@@ -23,7 +23,7 @@ src = "search-generative.png"
 alt = "Generative Google search results for 2026."
 ///
 
-The New Year is approaching, it's time to sum up the results of this year. Let me tell you what I was doing in 2026, how my [plans for the past year]{post:results-of-2025-for-me-and-the-blog} went, and what my plans are for the coming year.
+The new year is almost here. Time to look back at this one. Here's what I did in 2026, how my [plans for the year]{post:results-of-2025-for-me-and-the-blog}  panned out, and what my plans are for the coming year.
 
 <!-- more -->
 
