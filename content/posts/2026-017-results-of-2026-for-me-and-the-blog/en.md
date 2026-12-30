@@ -94,20 +94,20 @@ Country  | Unique Visitors
 🇳🇱 Netherlands | 194
 🇲🇽 Mexico | 188
 
-## Итоги по планам на 2026 год
+## Progress on 2026 plans
 
-По ощущениям — это самый разочаровывающий год из тех, за которые подводил итоги. Обычно неопределённость с будущим у меня уменьшается — в этом году увеличилась. Частично в этом виноваты пертурбации в индустрии, частично — «работа в стол» вместо завершения начатых проектов.
+It feels like this has been the most disappointing year of those I've prepared results posts for. Usually, based on the year's results, my uncertainty about the future decreases — this year it increased. Partially, this is due to perturbations in the industry, and partially due to "laying the groundwork for the future" instead of completing ongoing projects. In a couple of years, I'll have to look back and see whether that was a good call.
 
-> Выйти из творческого отпуска.
+> Finish the sabbatical
 
 Из творческого отпуска вышел, есть [отчёт]{post:the-results-of-the-sabbatical-2024-2026}. Но работу пока не нашёл — [ищу]{post:looking-for-a-job-2026}. Можно сказать, нахожусь в лимбо.
 
-> Закончить серию постов [Взгляд на управление]{tags:vantage-on-management}.
+> Finish the [Vantage on management]{tags:vantage-on-management} post series.
 
 Закончил, очень доволен результатом. Хотелось бы ещё пару написать, но там сложные темы, которые требуют слишком много времени.
 
-> Провести эксперимент с монетизацией Feeds Fun.
-> После эксперимента либо продолжить заниматься Feeds Fun как работой, либо найти работу.
+> Finish the Feeds Fun monetization experiment.
+> After the experiment, either continue working on Feeds Fun as a job or find a job.
 
 Подготовил всё для монетизации, кроме подключения платёжной системы. На текущий момент не уверен, что надо тратить на это время.
 
@@ -125,11 +125,11 @@ Feeds Fun сталкивался (и будет сталкиваться в сл
 
 Поэтому перевожу Feeds Fun обратно в экспериментальный режим, а сам продолжаю искать работу.
 
-> Начать систематически тренировать разговорный английский.
+> Start systematically practicing spoken English.
 
 Начал, тренирую, восстановил и улучшил навыки.
 
-> Разобраться с разработкой в паре с LLM агентами.
+> Figure out how to develop software together with LLM agents.
 
 Разобрался, но потратил куда больше времени, чем хотелось бы.
 
@@ -139,7 +139,7 @@ Feeds Fun сталкивался (и будет сталкиваться в сл
 
 Результатами доволен.
 
-> Продолжать эксперименты с геймдевом.
+> Continue experiments with gamedev.
 
 Продолжил. Эксперимента было два:
 
@@ -150,7 +150,7 @@ Feeds Fun сталкивался (и будет сталкиваться в сл
 
 Агенты хороши, когда знаешь, что конкретно нужно сделать. Но если нужно делать исследовательскую работу, то весь профит от генерации кода пропадает. Во-первых, основная сложность сдвигается со сбора информации и генерации кода на проектирование, чего агенты вообще не могут. Во-вторых, количество архитектурных ошибок в коде возрастает на порядки, а значит, и время на его ревью.
 
-> Похудеть ещё на 5-10 кг
+> Drop 5-10 kg more.
 
 Полный провал. Жена вернулась из полугодовой командировки, и я обратно набрал все 10 кг, которые сбросил за время её отсутствия в 2025.
 
