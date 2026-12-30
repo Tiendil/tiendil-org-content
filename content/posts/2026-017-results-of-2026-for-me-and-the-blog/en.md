@@ -29,25 +29,25 @@ The new year is almost here. Time to look back at this one. Here's what I did in
 
 ## Blog metrics
 
-AI and Russia's internet crackdown are really rocking my blog:
+Between AI and Russia trying to ban the internet, my blog is having a pretty rough time:
 
 - Visits to the site dropped by half.
 - Google search impressions fell by a quarter.
 
-On the bright side, though, the blog got 22k impressions in Google’s generative search results in the last 6 months — almost 3 times the number of unique visitors the site got all year.
+On the bright side, the blog got 22k impressions in Google's generative search results n the last 6 months alone — almost 3 times the number of unique visitors the site got all year.
 
-Generative search is when you get an AI-generated answer right away, complete with links to the sources — the blog's content is used to generate the answer, but nobody visits the site.
+Generative search is when you get an AI-generated answer right away, complete with links to the sources — the blog's content is used to generate the answer, but nobody clicks through to the site.
 
 /// brigid-images
 src = "generative-search-example.png"
-caption = "How the use of blog materials might look like."
+caption = "Here's an example of what that might look like in search results."
 ///
 
-Generative search results are, of course, a strong blow to personal blogs. After all, bloggers like me don't sell anything. For us, the value of a blog lies in sharing our personal worldview with readers. And that requires, **firstly**, that the reader reads the entire post (rather than information chewed up and spat out by statistics), and, **secondly**, that the reader goes on to explore other posts, subscribes to the blog, etc. Generative search kills both.
+Generative search results are, of course, a serious blow to personal blogs. After all, bloggers like me don't sell anything. For us, the value of a blog lies in sharing our personal worldview with readers. And that requires, **firstly**, that the reader reads the entire post (rather than some statistically pre-chewed version of it), and, **secondly**, that the reader goes on to explore other posts, subscribes to the blog, etc. Generative search kills both.
 
-I don't know, yet, what to do about this — I'll think about that problem next year. I don't want to move back to centralized platforms, as that would mean giving up control over my content and becoming dependent on the platform. Plus, most platforms will continue destroying public space, as Reddit is doing, for example.
+I don't know what to do about it yet — I'll think about it next year. I don't want to move back to centralized platforms, as that would mean giving up control over my content and becoming dependent on the platform. Plus, most platforms will continue destroying public space, as Reddit is doing, for example.
 
-The number of subscribers in the [Russian-language Telegram](https://t.me/tiendil_org_ru) has grown by 25% and now stands at 148. The [English-language Telegram](https://t.me/tiendil_org_en) is inactive.
+My [Russian-language Telegram](https://t.me/tiendil_org_ru) channel now has 148 subscribers — up 25% from last year. My [English-language Telegram](https://t.me/tiendil_org_en) is inactive.
 
 ## Posts
 
@@ -164,7 +164,7 @@ Given all the uncertainty, next year's motto is "improvise your way to greater c
 
 My main focus will be finding an interesting job that pays well and, with any luck, lets me inflict some good on the world. My first stab at it in November showed that this was going to be harder than I'd expected.
 
-For obvious reasons, once I find a job, I’ll have to revise all my other plans.
+For obvious reasons, once I find a job, I'll have to revise all my other plans.
 
 What should be done in 2027:
 
