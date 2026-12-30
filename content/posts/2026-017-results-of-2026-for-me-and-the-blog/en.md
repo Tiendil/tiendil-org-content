@@ -154,11 +154,11 @@ Agents are good when you know exactly what needs to be done. But if you need to 
 
 A complete failure. My wife came back from a six-month business trip, and I got back all 10 kg I lost during her absence in 2025.
 
-## Вне планов на год
+## Outside of the yearly plans
 
-Из незапланированного могу выделить только создание [дашборда метрик Monsters & Memories](https://tiendil.github.io/monsters-and-memories-stats/), чтобы сохранить историю динамики подписок в этой ММО.
+The only unplanned thing worth mentioning is that I built a [metrics dashboard for Monsters & Memories](https://tiendil.github.io/monsters-and-memories-stats/) to keep a historical record of subscription trends in this MMO.
 
-## Планы на следующий год
+## Plans for the next year
 
 Из-за неопределённости девиз следующего года — «импровизация с целью увеличить определённость» :-D
 
