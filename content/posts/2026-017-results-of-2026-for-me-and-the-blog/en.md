@@ -160,31 +160,31 @@ The only unplanned thing worth mentioning is that I built a [metrics dashboard f
 
 ## Plans for the next year
 
-Из-за неопределённости девиз следующего года — «импровизация с целью увеличить определённость» :-D
+Given all the uncertainty, next year's motto is "improvise your way to greater certainty" :-D
 
-Основным моим занятием будет поиск интересной работы с хорошей оплатой и, по возможности, с нанесением пользы миру. Первый заход в ноябре показал, что это будет сложнее, чем я думал.
+My main focus will be finding an interesting job that pays well and, with any luck, lets me inflict some good on the world. My first stab at it in November showed that this was going to be harder than I'd expected.
 
-По понятным причинам в момент нахождения работы все остальные планы будут переформатированы.
+For obvious reasons, once I find a job, I’ll have to revise all my other plans.
 
-Что нужно сделать в 2027 году:
+What should be done in 2027:
 
-1. Найти работу.
-2. Завершить работу над базовым харнессом:
-    - Доработать [donna](https://github.com/Tiendil/donna).
-    - Доработать [depmesh](https://github.com/Tiendil/depmesh).
-    - Доработать и опубликовать внешний переносимый харнесс (как отдельный репозиторий со спеками, конфигами, скилами, etc.).
-    - Опубликовать пост о том, как со всем этим работать.
-    - Если получится, померить эффективность харнесса в сравнении с альтернативами. Проблема в том, что он требует подготовки проекта и концептуально должен эволюционировать вместе с проектом, а не «просто подключаться» к нему. Поэтому стандартные бенчмарки не подходят.
-3. Переключиться на написание постов на английском с переводом на русский. Сейчас я пишу посты на русском и потом перевожу их на английский. Расчитываю, что это поможет получить больше практики в английском.
-4. Похудеть на 5-10 кг — мне понравился результат прошлой попытки, надо повторить, но на этот раз без откатов.
+1. Find a job.
+2. Finish development of the basic harness:
+    - Finish implementing the core functionality of [donna](https://github.com/Tiendil/donna).
+    - Finish implementing the core functionality of [depmesh](https://github.com/Tiendil/depmesh).
+    - Finish implementing the core functionality and publish the external portable harness (as a separate repository with specs, configs, skills, etc.).
+    - Publish a post about how to work with all of this.
+    - If possible, measure the effectiveness of the harness compared to alternatives. The problem is that my harness requires project preparation and conceptually should evolve together with the project, rather than just "plugging into" it. Therefore, standard benchmarks are not suitable.
+3. Switch to writing posts in English with translation into Russian. Currently, I write posts in Russian and then translate them into English. I hope this will help me get more practice in English.
+4. Lose 5-10 kg — I liked the result of my previous attempt; it should be repeated, but this time without setbacks.
 
-Чем буду заниматься в свободное время:
+What I will be doing in my free time:
 
-1. Геймдев:
-    - Допилить движок.
-    - Сделать прототип какой-нибудь игры на движке.
+1. Gamedev:
+    - Finish the prototype of the game engine.
+    - Make a small game on the engine.
 2. Feeds Fun:
-    - Пересмотреть концепцию.
-    - Реализовывать фичи из [roadmap](https://github.com/users/Tiendil/projects/1), чтобы проект жил.
-3. Блог — вернуться к написанию крупноформатных постов.
-4. Прокачивать базовый немецкий и наполнять словарь.
+    - Pivot the project.
+    - Implement features from the [roadmap](https://github.com/users/Tiendil/projects/1), so that the project can continue to live.
+3. Return to writing large-format posts on the blog.
+4. Keep working on the basics of German and building up my vocabulary.
