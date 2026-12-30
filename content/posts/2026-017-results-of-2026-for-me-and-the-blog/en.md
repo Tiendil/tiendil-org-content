@@ -102,7 +102,7 @@ It feels like this has been the most disappointing year since I started writing 
 
 > Finish the sabbatical
 
-The sabbatical has finished, here is the [report]{post:the-results-of-the-sabbatical-2024-2026}. But I haven't found a job yet — [looking]{post:looking-for-a-job-2026}. So, one could say I'm in limbo.
+The sabbatical is over. Here is the [report]{post:the-results-of-the-sabbatical-2024-2026}. But I haven't found a job yet — [still looking]{post:looking-for-a-job-2026}. One could say I'm in limbo.
 
 > Finish the [Vantage on management]{tags:vantage-on-management} post series.
 
@@ -150,7 +150,7 @@ The experiments continued. There were two of them:
 
 I like how the engine is shaping up, but there's still a lot of work to be done, and agents aren't particularly good at it.
 
-Agents are good when you know exactly what needs to be done. But if you need to do research work, all the benefits of code generation disappear. **Firstly**, the main complexity shifts from gathering information and generating code to design, which agents cannot do at all. **Secondly**, the number of architectural errors in the code increases by orders of magnitude, which means more time for its review.
+Agents are good when you know exactly what needs to be done. But if you need to do research work, all the benefits of code generation disappear. **Firstly**, the main complexity shifts from gathering information and generating code to design, which agents cannot do at all. **Secondly**, the number of architectural errors in the code increases by orders of magnitude — and so does the time it takes to review it.
 
 > Drop 5-10 kg more.
 
@@ -178,7 +178,7 @@ What I plan to do in 2027:
     - Publish a post about how to work with all of this.
     - If possible, measure the effectiveness of the harness compared to alternatives. The problem is that my harness requires project preparation and conceptually should evolve together with the project, rather than just "plugging into" it. Therefore, standard benchmarks are not suitable.
 3. Switch to writing posts in English with translation into Russian. Currently, I write posts in Russian and then translate them into English. I hope this will help me get more practice in English.
-4. Lose 5-10 kg — I liked the result of my previous attempt; it should be repeated, but this time without setbacks.
+4. Lose 5–10 kg — I liked the results last time, so let's do it again. And keep it off this time.
 
 What I will be doing in my free time:
 
