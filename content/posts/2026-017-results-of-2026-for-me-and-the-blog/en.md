@@ -51,39 +51,37 @@ The number of subscribers in the [Russian-language Telegram](https://t.me/tiendi
 
 ## Posts
 
-За год написал 17 постов — раза в 2 меньше, чем хотелось бы. Всё из-за агентов — всё время уходит на эксперименты с ними.
+For this year, I've written 17 posts — about 2 times less than I would have wanted. Most of the time was spent on experiments with agents.
 
-**Топ новых постов за 2026 год**
+**The top new posts for 2026**
 
- # | Русскоязычная версия  | Англоязычная версия
+ # | English version  | Russian version
 --- | ------------- | -------------
-1 | []{post:notes-on-coding-agents}  | []{post:@lang=en:@lang-title=ru:rust-the-language-things-get-rewritten-in}
-2 | []{post:rust-the-language-things-get-rewritten-in}  | []{post:@lang=en:@lang-title=ru:monsters-and-memories-metrics-dashboard}
-3 | []{post:looking-for-partners-and-projects}  | []{post:@lang=en:@lang-title=ru:looking-for-a-job-2026}
-4 | []{post:impromptu-on-ai-and-industry}  | []{post:@lang=en:@lang-title=ru:notes-on-coding-agents}
-5 | []{post:the-results-of-the-sabbatical-2024-2026}  | []{post:@lang=en:@lang-title=ru:the-results-of-the-sabbatical-2024-2026}
+1 | []{post:rust-the-language-things-get-rewritten-in}  | []{post:@lang=ru:@lang-title=en:notes-on-coding-agents}
+2 | []{post:monsters-and-memories-metrics-dashboard}  | []{post:@lang=ru:@lang-title=en:rust-the-language-things-get-rewritten-in}
+3 | []{post:looking-for-a-job-2026}  | []{post:@lang=ru:@lang-title=en:looking-for-partners-and-projects}
+4 | []{post:notes-on-coding-agents}  | []{post:@lang=ru:@lang-title=en:impromptu-on-ai-and-industry}
+5 | []{post:the-results-of-the-sabbatical-2024-2026}  | []{post:@lang=ru:@lang-title=en:the-results-of-the-sabbatical-2024-2026}
 
-**Топ всех постов за 2026 год**
+**The overall top posts for 2026**
 
- # | Русскоязычная версия  | Англоязычная версия
---- | ------------- | -------------
-1 | []{post:slay-the-princess-combinatoric-narrative}  | []{post:@lang=en:@lang-title=ru:dungeon-generation-from-simple-to-complex}
-2 | []{post:genes-memes-memeplexes}  | []{post:@lang=en:@lang-title=ru:slay-the-princess-combinatoric-narrative}
-3 | []{post:notes-on-coding-agents}  | []{post:@lang=en:@lang-title=ru:rust-the-language-things-get-rewritten-in}
-4 | []{post:two-years-writing-rfc-statistics}  | []{post:@lang=en:@lang-title=ru:using-dall-e-3-for-gamedev}
-5 | []{post:about-book-harry-potter}  | []{post:@lang=en:@lang-title=ru:computation-mechanics-and-e-machines}
+1 | []{post:dungeon-generation-from-simple-to-complex}  | []{post:@lang=ru:@lang-title=en:slay-the-princess-combinatoric-narrative}
+2 | []{post:slay-the-princess-combinatoric-narrative}  | []{post:@lang=ru:@lang-title=en:genes-memes-memeplexes}
+3 | []{post:rust-the-language-things-get-rewritten-in}  | []{post:@lang=ru:@lang-title=en:notes-on-coding-agents}
+4 | []{post:using-dall-e-3-for-gamedev}  | []{post:@lang=ru:@lang-title=en:two-years-writing-rfc-statistics}
+5 | []{post:computation-mechanics-and-e-machines}  | []{post:@lang=ru:@lang-title=en:about-book-harry-potter}
 
-Интересная статистика:
+Curious facts:
 
-- **Количество переходов из ИИ-сервисов уменьшилось в 3 раза** с 79 до 24 (ChatGPT: 50 => 14, Perplexity: 29 => 10). Видимо, за счёт улучшения ИИ :-D
-- Количество переходов из DuckDuckGo продолжает расти: с 46 до 76.
-- Количество переходов из Kagi выросло с 43 до 146.
+- **The number of visits from AI services decreased 3 times** from 79 to 24 (ChatGPT: 50 => 14, Perplexity: 29 => 10). Apparently, thanks to improved AI :-D
+- The number of visits from DuckDuckGo continues to grow: from 46 to 76.
+- The number of visits from Kagi increased almost 4 times: from 43 to 146.
 
-Поисковик Kagi примечателен тем, что поддерживает «small web» — персональные сайты, как мой. Они ведут базу данных личных сайтов и дают им приоритет в выдаче (насколько я понимаю), плюс поддерживают отдельную навигацию по таким сайтам.
+One thing that makes Kagi stand out as a search engine is its support for the "small web" — personal sites like mine. Kagi maintains a database of personal websites and give them priority in search results (as far as I understand), plus it offers a dedicated way to browse them.
 
-**Топ-10 стран по уникальным посетителям**
+**Top 10 countries by unique visitors**
 
-Страна  | Уникальные посетители
+Country  | Unique Visitors
 ------------- | -------------
 🇷🇺 Russian Federation | 1.1k
 🇺🇸 United States | 1k
