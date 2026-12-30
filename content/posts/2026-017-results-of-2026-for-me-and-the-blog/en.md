@@ -60,7 +60,7 @@ I wrote 17 posts this year — about half as many as I'd have liked. It's all be
 1 | []{post:rust-the-language-things-get-rewritten-in}  | []{post:@lang=ru:@lang-title=en:notes-on-coding-agents}
 2 | []{post:monsters-and-memories-metrics-dashboard}  | []{post:@lang=ru:@lang-title=en:rust-the-language-things-get-rewritten-in}
 3 | []{post:looking-for-a-job-2026}  | []{post:@lang=ru:@lang-title=en:looking-for-partners-and-projects}
-4 | []{post:notes-on-coding-agents}  | []{post:@lang=ru:@lang-title=en:impromptu-on-ai-and-industry}
+4 | []{post:notes-on-coding-agents}  | []{post:@lang=ru:@lang-title=ru:impromptu-on-ai-and-industry}
 5 | []{post:the-results-of-the-sabbatical-2024-2026}  | []{post:@lang=ru:@lang-title=en:the-results-of-the-sabbatical-2024-2026}
 
 **Top posts of 2026 — overall**
@@ -68,7 +68,7 @@ I wrote 17 posts this year — about half as many as I'd have liked. It's all be
  # | English version  | Russian version
 --- | ------------- | -------------
 1 | []{post:dungeon-generation-from-simple-to-complex}  | []{post:@lang=ru:@lang-title=en:slay-the-princess-combinatoric-narrative}
-2 | []{post:slay-the-princess-combinatoric-narrative}  | []{post:@lang=ru:@lang-title=en:genes-memes-memeplexes}
+2 | []{post:slay-the-princess-combinatoric-narrative}  | []{post:@lang=ru:@lang-title=ru:genes-memes-memeplexes}
 3 | []{post:rust-the-language-things-get-rewritten-in}  | []{post:@lang=ru:@lang-title=en:notes-on-coding-agents}
 4 | []{post:using-dall-e-3-for-gamedev}  | []{post:@lang=ru:@lang-title=en:two-years-writing-rfc-statistics}
 5 | []{post:computation-mechanics-and-e-machines}  | []{post:@lang=ru:@lang-title=en:about-book-harry-potter}
