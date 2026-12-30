@@ -43,7 +43,7 @@ src = "generative-search-example.png"
 caption = "How the use of blog materials might look like."
 ///
 
-Generative search results are, of course, a strong blow to personal blogs. After all, bloggers like me don't sell anything. For us, the value of a blog lies in sharing our personal worldview with readers. And that requires, firstly, that the reader reads the entire post (rather than information chewed up and spat out by statistics), and, secondly, that the reader goes on to explore other posts, subscribes to the blog, etc. Generative search kills both.
+Generative search results are, of course, a strong blow to personal blogs. After all, bloggers like me don't sell anything. For us, the value of a blog lies in sharing our personal worldview with readers. And that requires, **firstly**, that the reader reads the entire post (rather than information chewed up and spat out by statistics), and, **secondly**, that the reader goes on to explore other posts, subscribes to the blog, etc. Generative search kills both.
 
 I don't know, yet, what to do about this — I'll think about that problem next year. I don't want to move back to centralized platforms, as that would mean giving up control over my content and becoming dependent on the platform. Plus, most platforms will continue destroying public space, as Reddit is doing, for example.
 
@@ -100,59 +100,59 @@ It feels like this has been the most disappointing year of those I've prepared r
 
 > Finish the sabbatical
 
-Из творческого отпуска вышел, есть [отчёт]{post:the-results-of-the-sabbatical-2024-2026}. Но работу пока не нашёл — [ищу]{post:looking-for-a-job-2026}. Можно сказать, нахожусь в лимбо.
+The sabbatical has finished, here is the [report]{post:the-results-of-the-sabbatical-2024-2026}. But I haven't found a job yet — [looking]{post:looking-for-a-job-2026}. So, one could say I'm in limbo.
 
 > Finish the [Vantage on management]{tags:vantage-on-management} post series.
 
-Закончил, очень доволен результатом. Хотелось бы ещё пару написать, но там сложные темы, которые требуют слишком много времени.
+Finished, proud of the result. I would like to write a couple more essays, but topics are complex and require too much time.
 
 > Finish the Feeds Fun monetization experiment.
 > After the experiment, either continue working on Feeds Fun as a job or find a job.
 
-Подготовил всё для монетизации, кроме подключения платёжной системы. На текущий момент не уверен, что надо тратить на это время.
+Generally, I've prepared everything required for turning on monetization, except for connecting the payment system. At the moment, I'm not sure it's worth spending time on that.
 
-Feeds Fun сталкивался (и будет сталкиваться в следующем году) с несколькими сложностями.
+Feeds Fun has encountered (and will encounter next year) several difficulties.
 
-Во-первых, между разработкой Feeds Fun и экспериментами с агентами я неизменно выбирал агентов: какие перспективы у Feeds Fun, непонятно, а навыки работы с агентами в любом случае нужны.
+**First**, whenever I had to choose between working on Feeds Fun and experimenting with agents, I invariably chose the latter. The prospects for Feeds Fun are unclear, while aquiring agent-related skills will come in handy anyway.
 
-Во-вторых, есть сильное подозрение, что концепция Feeds Fun может резко устареть в ближайшие годы. Из-за ИИ, конечно.
+**Second**, I have a strong gut feeling that the Feeds Fun concept may become obsolete in the coming years, due to AI, of course.
 
-Например, тот же OpenAI Dot может собрать упрощённую персональную версию читалки новостей со схожей функциональностью. Она будет хуже в плане юзабилити, оптимизации и стоимости, но будет на порядок лучше в плане подключения новых источников информации.
+For example, the same OpenAI Dot can assemble a simplified personal version of a news reader with similar functionality. It will be worse in terms of usability, optimization, and cost, but it will be far better in terms of connecting new sources of information.
 
-Возможно, вместо допиливания Feeds Fun стоит переосмыслить концепцию и делать что-то новое на базе наработанного опыта и кода. Я не верю в теорию, что время SaaS ушло, но концепция однозначно должна будет измениться. На текущий момент я вижу SaaS будущего как платные специализированные интерфейсы, хранилища и алгоритмы, подключаемые к вашим персональным агентам. В такую картину Feeds Fun вписывается, но при условии расширения его функциональности с новостей на любые потоки информации и фокусе на приватности.
+Maybe, instead of finishing Feeds Fun, it makes sense to rethink the concept and create something new based on the experience aquired and the code written. I don't believe in the theory that the SaaS era is over, but the concept of SaaS will definitely have to change. At the moment, I see the future of SaaS as paid specialized interfaces, storages, and algorithms that can be connected to your personal agents. Feeds Fun fits into this picture, but only if its functionality is expanded from news to steams of any information and focused on privacy.
 
-В-третьих, учитывая зыбкие перспективы текущей версии Feeds Fun, не хочется встревать в юридическое оформление компании только ради него.
+**Third**, considering the vague perspectives of the current version of Feeds Fun, I don't want to get involved in the legal hassles of setting up a company just for it.
 
-Поэтому перевожу Feeds Fun обратно в экспериментальный режим, а сам продолжаю искать работу.
+Therefore, I am putting Feeds Fun back into experimental mode, while I continue looking for a job.
 
 > Start systematically practicing spoken English.
 
-Начал, тренирую, восстановил и улучшил навыки.
+Started, have been practicing, restored and improved my skills.
 
 > Figure out how to develop software together with LLM agents.
 
-Разобрался, но потратил куда больше времени, чем хотелось бы.
+I believe that I figured it out, but it took much more time than I would have liked.
 
 - []{post:notes-on-coding-agents}
-- Разрабатываю свои утилиты: [donna](https://github.com/Tiendil/donna), [depmesh](https://github.com/Tiendil/depmesh).
-- Постепенно допиливаю собственный (внешний) харнесс, в следующем году пошарю. В этом, к сожалению, не успел.
+- I'm developing a set of tools for working with agents: [donna](https://github.com/Tiendil/donna), [depmesh](https://github.com/Tiendil/depmesh).
+- I'm gradually refining my own (external) harness and plan to share it next year. Unfortunately, I haven't had enough time to finish it this year.
 
-Результатами доволен.
+Generally, I'm happy with the results.
 
 > Continue experiments with gamedev.
 
-Продолжил. Эксперимента было два:
+Experiments has been continued, there were two of them:
 
-1. Перед поездкой на DevGAMM Gdańsk я попробовал сделать прототип герметичной/камерной interactive fiction с симуляцией персонажей и фокусом на генерацию текстов. Генерацию текстов сделал (каждый персонаж мог описывать событие с собственной точки зрения), симуляцию и игровые механики — не успел. Поэтому проект остался недоделанным.
-2. Во второй половине года продолжил развивать наработки, оставшиеся от [world builders 2023]{tags:world-builders-2023} и предыдущего эксперимента. Они эволюционируют куда-то в сторону движка с фокусом на разработку игр с помощью агентов, но очень медленно.
+1. Before the trip to DevGAMM Gdańsk, I tried to make a prototype of a hermetic/chamber interactive fiction with character simulation and a focus on text generation. I managed to implement text generation (each character could describe an event from their own perspective), but I didn't have time to implement simulation and game mechanics. Therefore, the project remained unfinished.
+2. At the second half of the year, I continued developing the groundwork left from [world builders 2023]{tags:world-builders-2023} and the previous experiment. I ended up with a prototype of a game engine focused on developing games with the help of agents.
 
-Мне нравится получающийся движок, но работы ещё очень много, и агенты с ней плохо справляются.
+I like how the engine is shaping up, but there's still a lot of work to be done, and agents aren't particularly good at it.
 
-Агенты хороши, когда знаешь, что конкретно нужно сделать. Но если нужно делать исследовательскую работу, то весь профит от генерации кода пропадает. Во-первых, основная сложность сдвигается со сбора информации и генерации кода на проектирование, чего агенты вообще не могут. Во-вторых, количество архитектурных ошибок в коде возрастает на порядки, а значит, и время на его ревью.
+Agents are good when you know exactly what needs to be done. But if you need to do research work, all the benefits of code generation disappear. **Firstly**, the main complexity shifts from gathering information and generating code to design, which agents cannot do at all. **Secondly**, the number of architectural errors in the code increases by orders of magnitude, which means more time for its review.
 
 > Drop 5-10 kg more.
 
-Полный провал. Жена вернулась из полугодовой командировки, и я обратно набрал все 10 кг, которые сбросил за время её отсутствия в 2025.
+A complete failure. My wife came back from a six-month business trip, and I got back all 10 kg I lost during her absence in 2025.
 
 ## Вне планов на год
 
@@ -186,3 +186,6 @@ Feeds Fun сталкивался (и будет сталкиваться в сл
     - Пересмотреть концепцию.
     - Реализовывать фичи из [roadmap](https://github.com/users/Tiendil/projects/1), чтобы проект жил.
 3. Блог — вернуться к написанию крупноформатных постов.
+
+
+TODO: german, english-first blogging
