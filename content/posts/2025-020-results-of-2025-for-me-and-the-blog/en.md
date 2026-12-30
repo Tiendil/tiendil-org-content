@@ -52,7 +52,7 @@ I've written 20 posts this year — closer to my usual working pace than to my s
 4 | []{post:fun-case-of-speeding-up-data-retrieval-with-psycopg}  | []{post:@lang=ru:@lang-title=en:how-to-design-a-dungeon}
 5 | []{post:about-book-harry-potter}  | []{post:@lang=ru:@lang-title=ru:julia-experience}
 
-Fun fact:
+Fun facts:
 
 - The amount of traffic from AI services increased 11 times: from 7 to 79 (ChatGPT — 50, Perplexity — 29).
 - The amount of traffic from DuckDuckGo nearly tripled: from 15 to 46.
