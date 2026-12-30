@@ -43,13 +43,13 @@ src = "generative-search-example.png"
 caption = "How the use of blog materials might look like."
 ///
 
-Для персональных блогов генеративная выдача, конечно, сильный удар. Такие блогеры, как я, ведь ничего не продают. Ценность блога для нас состоит в донесении личной картины мира до читателя. А это требует, во-первых, чтобы читатель прочитал весь пост (а не пережёванную статистикой информацию), а во-вторых, чтобы читатель пошёл изучать другие посты, подписался на блог, etc. Генеративная выдача убивает и то и другое.
+Generative search results are, of course, a strong blow to personal blogs. After all, bloggers like me don't sell anything. For us, the value of a blog lies in sharing our personal worldview with readers. And that requires, firstly, that the reader reads the entire post (rather than information chewed up and spat out by statistics), and, secondly, that the reader goes on to explore other posts, subscribes to the blog, etc. Generative search kills both.
 
-Что с этим делать, пока не знаю — буду думать в следующем году. Уходить на централизованные платформы не хочу, так как это отдача контроля над контентом и зависимость от платформы. Плюс большинство платформ будет дальше убивать публичное пространство, как это делает Reddit, например.
+I don't know, yet, what to do about this — I'll think about that problem next year. I don't want to move back to centralized platforms, as that would mean giving up control over my content and becoming dependent on the platform. Plus, most platforms will continue destroying public space, as Reddit is doing, for example.
 
-Количество подписчиков в [русскоязычном Телеграме](https://t.me/tiendil_org_ru) выросло на 25% и теперь составляет 148 человек. [Англоязычный Телеграм](https://t.me/tiendil_org_en) неактивен.
+The number of subscribers in the [Russian-language Telegram](https://t.me/tiendil_org_ru) has grown by 25% and now stands at 148. The [English-language Telegram](https://t.me/tiendil_org_en) is inactive.
 
-## Посты
+## Posts
 
 За год написал 17 постов — раза в 2 меньше, чем хотелось бы. Всё из-за агентов — всё время уходит на эксперименты с ними.
 
