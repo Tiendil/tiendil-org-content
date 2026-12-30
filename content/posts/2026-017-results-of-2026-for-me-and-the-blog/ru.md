@@ -3,7 +3,7 @@ title = "Итоги 2026 года для меня и блога"
 tags = [ "blog", "practice", "reflection", "annual-report"]
 published_at = "2026-12-30T12:00:00+00:00"
 seo_description = "Рассказываю, чем занимался в 2026 году, что с планами на год уходящий, что с ними же на год грядущий."
-seo_image = "cover.png"
+seo_image = "site-unique-visitors.png"
 ---
 
 /// brigid-images

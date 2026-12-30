@@ -3,7 +3,7 @@ title = "How 2026 went for me and my blog"
 tags = [ "blog", "practice", "reflection", "annual-report"]
 published_at = "2026-12-30T12:00:00+00:00"
 seo_description = "What I did in 2026, how my plans for the past year went, and what my plans are for the coming year."
-seo_image = "cover.png"
+seo_image = "site-unique-visitors.png"
 ---
 
 /// brigid-images
