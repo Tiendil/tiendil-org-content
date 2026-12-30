@@ -51,9 +51,9 @@ My [Russian-language Telegram](https://t.me/tiendil_org_ru) channel now has 148 
 
 ## Posts
 
-For this year, I've written 17 posts — about 2 times less than I would have wanted. Most of the time was spent on experiments with agents.
+I wrote 17 posts this year — about half as many as I'd have liked. It's all because of the agents — all my time goes into experimenting with them.
 
-**The top new posts for 2026**
+**Top posts of 2026 — new posts only**
 
  # | English version  | Russian version
 --- | ------------- | -------------
@@ -63,7 +63,7 @@ For this year, I've written 17 posts — about 2 times less than I would have wa
 4 | []{post:notes-on-coding-agents}  | []{post:@lang=ru:@lang-title=en:impromptu-on-ai-and-industry}
 5 | []{post:the-results-of-the-sabbatical-2024-2026}  | []{post:@lang=ru:@lang-title=en:the-results-of-the-sabbatical-2024-2026}
 
-**The overall top posts for 2026**
+**Top posts of 2026 — overall**
 
 1 | []{post:dungeon-generation-from-simple-to-complex}  | []{post:@lang=ru:@lang-title=en:slay-the-princess-combinatoric-narrative}
 2 | []{post:slay-the-princess-combinatoric-narrative}  | []{post:@lang=ru:@lang-title=en:genes-memes-memeplexes}
@@ -73,11 +73,11 @@ For this year, I've written 17 posts — about 2 times less than I would have wa
 
 Curious facts:
 
-- **The number of visits from AI services decreased 3 times** from 79 to 24 (ChatGPT: 50 => 14, Perplexity: 29 => 10). Apparently, thanks to improved AI :-D
-- The number of visits from DuckDuckGo continues to grow: from 46 to 76.
-- The number of visits from Kagi increased almost 4 times: from 43 to 146.
+- **Referrals from AI services dropped more than threefold**: from 79 to 24 (ChatGPT: 50 => 14, Perplexity: 29 => 10). Apparently, thanks to improved AI :-D
+- Referrals from DuckDuckGo continued to grow: from 46 to 76.
+- Referrals from Kagi increased almost 4 times: from 43 to 146.
 
-One thing that makes Kagi stand out as a search engine is its support for the "small web" — personal sites like mine. Kagi maintains a database of personal websites and give them priority in search results (as far as I understand), plus it offers a dedicated way to browse them.
+One thing that makes Kagi stand out as a search engine is its support for the "small web" — personal sites like mine. Kagi keeps a database of personal websites and gives them priority in search results (as far as I understand). It also gives you a tool to browse them.
 
 **Top 10 countries by unique visitors**
 
