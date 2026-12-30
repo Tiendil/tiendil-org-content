@@ -96,7 +96,7 @@ Country  | Unique Visitors
 
 ## Progress on 2026 plans
 
-It feels like this has been the most disappointing year of those I've prepared results posts for. Usually, based on the year's results, my uncertainty about the future decreases — this year it increased. Partially, this is due to perturbations in the industry, and partially due to "laying the groundwork for the future" instead of completing ongoing projects. In a couple of years, I'll have to look back and see whether that was a good call.
+It feels like this has been the most disappointing year since I started writing these posts. Usually, based on the year's results, my uncertainty about the future decreases — this year it increased. Partially, this is due to perturbations in the industry, and partially due to "laying the groundwork for the future" instead of completing ongoing projects. In a couple of years, I'll have to look back and see whether that was a good call.
 
 > Finish the sabbatical
 
